@@ -1,0 +1,73 @@
+@use 'variables' as *;
+
+// Header
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px $page-padding-x;
+
+  .logo {
+    font-size: 36px;
+    font-weight: bold;
+
+    .logo-q    { color: $color-logo-accent; }
+    .logo-rest { color: $color-logo-dark; }
+  }
+
+  .nav {
+    display: flex;
+    gap: 32px;
+    font-size: 20px;
+
+    .nav-link {
+      color: $color-text;
+      text-decoration: none;
+
+      &.active { color: $color-active; }
+    }
+  }
+}
+
+// Page
+.page {
+  padding: 40px $page-padding-x;
+
+  .page-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+}
+
+// Quiz grid and cards
+.quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1100px;
+}
+
+.quiz-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 170px;
+  padding: 24px;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+
+  h3 {
+    margin: 0 0 12px;
+    font-size: 22px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+  }
+}

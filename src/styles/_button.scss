@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+.btn {
+  border: none;
+  border-radius: $radius;
+  color: $color-white;
+  font-family: inherit;
+  font-size: 18px;
+  padding: 10px 40px;
+  cursor: pointer;
+
+  // One rule for every variant, so each variant only sets its color
+  &-primary { background: $color-button-dark; }
+  &-start   { background: $color-button-muted; }
+  &-retake  { background: $color-button-black; }
+
+  &-answer {
+    background: $color-button-dark;
+    width: 100%;
+
+    &.selected {
+      background: $color-button-muted;
+    }
+  }
+}
