@@ -11,7 +11,7 @@
 
   // One rule for every variant, so each variant only sets its color
   &-primary { background: $color-button-dark; }
-  &-start   { background: $color-button-muted; }
+  &-start   { background: $color-button-green; }
   &-retake  { background: $color-button-black; }
 
   &-answer {
@@ -19,7 +19,7 @@
     width: 100%;
 
     &.selected {
-      background: $color-button-muted;
+      background: $color-button-green;
     }
   }
 }

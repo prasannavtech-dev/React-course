@@ -30,7 +30,7 @@
 }
 
 // Page
-.page {
+ #root {
   padding: 40px $page-padding-x;
 
   .page-title {
@@ -63,6 +63,7 @@
   p {
     margin: 0;
     font-size: 18px;
+    font-weight: 400;
   }
 
   .card-footer {
